@@ -1,0 +1,25 @@
+# Python virtual environment
+venv/
+.venv/
+
+# Environment variables and API keys
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Node dependencies
+node_modules/
+
+# Local database and generated files
+*.db
+.DS_Store
+# Local vector database
+chroma_db/
+
+# Uploaded documents
+uploads/
