@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduSaarthi | AI Learning Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="app-layout">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="brand">
+            <div class="brand-icon">E</div>
+            <span>EduSaarthi</span>
+        </div>
+
+        <div class="sidebar-content">
+
+            <p class="sidebar-label">YOUR LEARNING SPACE</p>
+
+            <div class="sidebar-item active">
+                <span>✦</span>
+                AI Assistant
+            </div>
+
+            <div class="sidebar-item">
+                <span>📚</span>
+                Study Materials
+            </div>
+
+            <div class="sidebar-item">
+                <span>🌐</span>
+                Multilingual Learning
+            </div>
+
+        </div>
+
+        <div class="sidebar-bottom">
+            <div class="sidebar-tip">
+                <span>💡</span>
+                <p>Learn something new every day. Your journey starts here!</p>
+            </div>
+            <p class="sidebar-footer">Powered by AI · Made for students</p>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Top Navigation -->
+        <header class="topbar">
+
+            <div>
+                <p class="top-label">YOUR PERSONAL LEARNING COMPANION</p>
+                <h2>AI Learning Assistant</h2>
+            </div>
+
+            <div class="top-status">
+                <span class="status-dot"></span>
+                Ready to help
+            </div>
+
+        </header>
+
+
+        <!-- Welcome Section -->
+        <section class="welcome-section">
+
+            <div class="welcome-text">
+                <span class="welcome-tag">✦ LEARN SMARTER WITH AI</span>
+
+                <h1>Make learning<br>
+                    <span>simple and interesting.</span>
+                </h1>
+
+                <p>
+                    Upload your study materials, ask questions in your
+                    preferred language, and understand concepts with ease.
+                </p>
+            </div>
+
+            <div class="welcome-illustration">
+                <div class="illustration-circle">
+                    <span>🎓</span>
+                </div>
+                <div class="floating-card card-one">📖 Learn</div>
+                <div class="floating-card card-two">✨ Explore</div>
+            </div>
+
+        </section>
+
+
+        <!-- Workspace -->
+        <section class="workspace">
+
+            <!-- PDF Upload -->
+            <div class="upload-card">
+
+                <div class="section-heading">
+                    <div class="section-icon purple-icon">📄</div>
+
+                    <div>
+                        <h3>Study Materials</h3>
+                        <p>Upload a PDF to begin your learning session.</p>
+                    </div>
+                </div>
+
+                <label for="pdfFile" class="upload-area" id="dropArea">
+
+                    <div class="upload-icon">☁️</div>
+
+                    <h4>Drop your PDF here</h4>
+
+                    <p>or <span>browse files</span> from your device</p>
+
+                    <small>PDF files only</small>
+
+                    <input type="file" id="pdfFile" accept=".pdf,application/pdf">
+
+                </label>
+
+                <p id="fileName" class="file-name">No file selected</p>
+
+                <button id="uploadBtn" class="primary-btn">
+                    <span>↑</span> Upload Study Material
+                </button>
+
+                <p id="status" class="status-message"></p>
+
+            </div>
+
+
+            <!-- Chat Section -->
+            <div class="chat-card">
+
+                <div class="section-heading chat-heading">
+
+                    <div class="section-icon blue-icon">🤖</div>
+
+                    <div>
+                        <h3>Ask EduSaarthi</h3>
+                        <p>Your questions, answered from your study material.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="chat-welcome" id="welcomeState">
+
+                    <div class="chat-welcome-icon">💬</div>
+
+                    <h3>What would you like to learn today?</h3>
+
+                    <p>
+                        Ask anything about your uploaded PDF.
+                        You can type in English, Telugu or Hindi.
+                    </p>
+
+                </div>
+
+
+                <!-- Answer Area -->
+                <div id="answer" class="answer-box" aria-live="polite"></div>
+
+
+                <!-- Voice Controls -->
+                <div class="voice-controls">
+
+                    <button id="speakBtn" class="listen-btn" style="display:none;">
+                        🔊 Listen to Answer
+                    </button>
+
+                    <audio id="audioPlayer" controls></audio>
+
+                </div>
+
+
+                <!-- Question Input -->
+                <div class="question-area">
+    <input type="text" id="question" placeholder="Ask your question here..." autocomplete="off">
+
+    <button id="micBtn" class="mic-btn" title="Speak your question">
+        🎤
+    </button>
+
+    <button id="askBtn" class="ask-btn">
+        Ask <span>➤</span>
+    </button>
+</div>
+
+<p id="micStatus" class="input-hint">
+    🎤 Click the microphone to speak your question.
+</p>
+
+                <p class="input-hint">
+                    ✨ Ask in your preferred language. EduSaarthi will respond in that language.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>EduSaarthi © 2026 · Making education easier for everyone.</p>
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
